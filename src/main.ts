@@ -1,7 +1,9 @@
-import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
+import { provideZoneChangeDetection } from '@angular/core';
+import { platformBrowser } from '@angular/platform-browser';
 
 import { AppModule } from './app/app.module';
 
-
-platformBrowserDynamic().bootstrapModule(AppModule)
-  .catch(err => console.error(err));
+platformBrowser().bootstrapModule(AppModule, {
+  // Existing components update fields from asynchronous subscriptions.
+  applicationProviders: [provideZoneChangeDetection()],
+}).catch((bootstrapError: unknown) => console.error(bootstrapError));

@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'shared-loading-spinner',
   templateUrl: './loading-spinner.component.html',
   styles: `
