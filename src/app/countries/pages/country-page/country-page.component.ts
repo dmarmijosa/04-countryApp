@@ -5,6 +5,7 @@ import { switchMap } from 'rxjs';
 import { Country } from '../../interfaces/country.interface';
 
 @Component({
+  standalone: false,
   selector: 'app-country-page',
   templateUrl: './country-page.component.html',
   styles: ``,

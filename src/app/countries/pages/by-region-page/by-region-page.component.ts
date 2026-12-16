@@ -5,6 +5,7 @@ import { Region } from '../../interfaces/region.type';
 
 
 @Component({
+  standalone: false,
   selector: 'app-by-region-page',
   templateUrl: './by-region-page.component.html',
   styles: ``,

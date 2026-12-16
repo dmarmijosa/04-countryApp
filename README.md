@@ -1,6 +1,12 @@
-# CountryApp
+# Country App
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.0.9.
+Angular 21 con TypeScript 5.9. Usa Node.js 22.12+ (rama 22) o Node.js 24 LTS.
+
+`npm ci` instala las dependencias; `npm run build` genera el sitio y `npm test -- --watch=false --browsers=ChromeHeadless` ejecuta las pruebas con Chrome/Chromium.
+
+**Límite conocido:** la búsqueda sigue apuntando a la API retirada de REST Countries v3.1. Esta actualización restaura la instalación y la compilación, pero no sustituye la fuente de datos. No añadas claves de API a una app que se ejecuta en el navegador.
+
+Originally, this project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.0.9.
 
 ## Development server
 

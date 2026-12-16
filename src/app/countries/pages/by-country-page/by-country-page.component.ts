@@ -3,6 +3,7 @@ import { Country } from '../../interfaces/country.interface';
 import { CountriesService } from '../../services/countries.service';
 
 @Component({
+  standalone: false,
   selector: 'app-by-country-page',
   templateUrl: './by-country-page.component.html',
   styles: ``,

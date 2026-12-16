@@ -3,6 +3,7 @@ import { CountriesService } from '../../services/countries.service';
 import { Country } from '../../interfaces/country.interface';
 
 @Component({
+  standalone: false,
   templateUrl: './by-capital-page.component.html',
 })
 export class ByCapitalPageComponent implements OnInit {

@@ -10,6 +10,7 @@ import {
 import { Subject, Subscription, debounceTime } from 'rxjs';
 
 @Component({
+  standalone: false,
   selector: 'shared-search-box',
   templateUrl: './search-box.component.html',
   styles: ``,
